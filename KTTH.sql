@@ -112,11 +112,11 @@ INSERT INTO grades (student_id, subject_id, score) VALUES
 ('SV03', 'IT02', 8.5),
 ('SV04', 'IT01', 9.0); 
 
--- Bảng grade_log (Giả lập sẵn 1 dòng lịch sử sửa điểm)
+
 INSERT INTO grade_log (student_id, old_score, new_score, change_date) VALUES 
 ('SV01', 2.0, 3.5, '2026-05-18 10:00:00');
 
--- 4. THỰC THI SCRIPT CÂU 2 (TRANSACTION THÊM SV02)
+
 START TRANSACTION;
 
 INSERT INTO students (student_id, full_name, total_debt) 
